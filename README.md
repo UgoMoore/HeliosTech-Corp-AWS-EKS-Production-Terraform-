@@ -252,7 +252,6 @@ This project follows a **professional SOC / DevOps documentation standard**, emp
 - Clarity and traceability
 - Security-first architecture
 - Reproducibility
-- Recruiter & ATS readability
 
 ---
 
